@@ -1,0 +1,16 @@
+node_modules
+.next
+.env
+.env.local
+.DS_Store
+*.log
+.cache
+/coverage
+next-env.d.ts
+tsconfig.tsbuildinfo
+
+# User's personal files in workspace — keep structure but don't commit data
+/workspace/*
+!/workspace/welcome.md
+!/workspace/src
+!/workspace/src/**
